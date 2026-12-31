@@ -5,7 +5,16 @@ exclude:
   - PLAN.md
   - README.md
   - docs/
-  - scripts/
+  # В scripts/ лежат и публичные страницы скриптов (*.html), и служебные сборщики.
+  # Исключать каталог целиком нельзя: 33 RU-страницы скриптов отдают 404.
+  - scripts/fix_metrika.py
+  - scripts/fix_metrika_dupes.py
+  - scripts/fix_metrika_pass2.py
+  - scripts/fix_metrika_pass3.py
+  - scripts/fix_metrika_pass4.py
+  - scripts/generate_sidebar.py
+  - scripts/generate_sitemap.py
+  - scripts/generate-agents.sh
   - gsc-reports/
   - "*.py"
   - cloudflare-worker.js
